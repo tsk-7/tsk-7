@@ -1,22 +1,38 @@
-# Hi, I'm Tharun Sai
+![Tharun Sai — Data and AI Engineering](https://raw.githubusercontent.com/tsk-7/tsk-7/main/assets/profile-banner.svg)
 
-I'm a B.Tech AI & Data Science student interested in data engineering, AI applications, and full-stack development.
+I build tools that help people explore messy datasets and ask better questions of them. My work brings together SQL analytics, retrieval-augmented generation, and full-stack web development.
 
-## What I build
+## Selected projects
 
-| Area | Focus |
-| --- | --- |
-| Data engineering | Python, SQL, PostgreSQL, ETL pipelines, and data modeling |
-| AI engineering | Retrieval-augmented generation (RAG) with LangChain, embeddings, vector search, and FastAPI |
-| Full-stack development | React.js interfaces, Spring Boot REST APIs, and MySQL databases |
+### CleanVisual
 
-## Projects
+Our team built a workspace for exploring unfamiliar datasets. Users can spot missing values and duplicates, clean their data, and visualize the results. A retrieval-augmented generation (RAG) assistant helps them navigate the platform.
 
-- **CleanVisual** — Team project for dataset profiling, cleaning, and visualization, with a RAG assistant.
-- **[Food Delivery Analytics & Restaurant Recommendation Engine](https://github.com/tsk-7/food-delivery-analytics-recommendation-engine)** — PostgreSQL and Power BI project for exploring order, revenue, and delivery trends and recommending restaurants.
+`Python` `FastAPI` `Pandas` `React` · [Project walkthrough ↗](https://www.linkedin.com/feed/update/urn:li:activity:7519646682293186560/)
 
-## Learning resources
+### Food Delivery Analytics & Restaurant Recommendation Engine
 
-- **Data engineering** — [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) for end-to-end pipelines, orchestration, and warehouse workflows.
-- **RAG and AI tooling** — [LLM Zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp) for knowledge-base Q&A, retrieval, and evaluation. [Hugging Face’s LangGraph introduction](https://huggingface.co/learn/agents-course/unit2/langgraph/introduction) for agent workflows.
-- **Full-stack web development** — [Learn React](https://react.dev/learn) for UI components, [Spring’s REST tutorial](https://spring.io/guides/tutorials/rest/) for APIs, and the [MySQL tutorial](https://dev.mysql.com/doc/refman/8.4/en/tutorial.html) for database fundamentals.
+I used SQL views to compare orders, revenue, and delivery performance across areas and meal times. The Power BI dashboard lets users filter by neighborhood and meal slot to explore restaurant recommendations.
+
+`PostgreSQL` `SQL` `Power BI` · [Explore the repository ↗](https://github.com/tsk-7/food-delivery-analytics-recommendation-engine)
+
+## Engineering toolkit
+
+| Area | What I work with |
+| :--- | :--- |
+| **Data engineering** | Python and SQL for ETL pipelines, PostgreSQL for relational modeling |
+| **AI & retrieval** | LangChain, embeddings, and vector search for knowledge-base Q&A |
+| **Full-stack websites** | React.js interfaces, Spring Boot REST APIs, and MySQL storage |
+
+<details>
+<summary><strong>Courses and learning resources</strong></summary>
+
+- **Data pipelines** · [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp)
+- **RAG and agents** · [LLM Zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp) · [Hugging Face’s LangGraph introduction](https://huggingface.co/learn/agents-course/unit2/langgraph/introduction)
+- **Web development** · [Learn React](https://react.dev/learn) · [Spring REST tutorial](https://spring.io/guides/tutorials/rest/) · [MySQL tutorial](https://dev.mysql.com/doc/refman/8.4/en/tutorial.html)
+
+</details>
+
+---
+
+Open to data engineering and AI engineering internships. [Connect on LinkedIn ↗](https://www.linkedin.com/in/tharun-sai-78419a354/)
